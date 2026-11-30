@@ -1,3 +1,5 @@
+![Banner](./.github/banner.svg)
+
 # token-radar-01 — token launch radar
 
 [![make.fun token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
@@ -31,3 +33,7 @@ node main.ts   # reads the snapshot, writes board.json, dashboard data,
 
 `tools/validate.mjs` checks the output: watchlist coverage, rank order,
 value math and dossier consistency.
+
+---
+
+Support this work: [GitHub Sponsors](https://github.com/sponsors/eightman999)
